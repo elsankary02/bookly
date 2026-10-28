@@ -23,7 +23,7 @@ class CustomRating extends StatelessWidget {
         Text(averageRating.toString(), style: StyleManger.textStyle16),
         const SizedBox(width: 6.3),
         //! Star Icon
-        Icon(FontAwesomeIcons.solidStar, color: ColorManger.kStar, size: 14),
+        FaIcon(FontAwesomeIcons.solidStar, color: ColorManger.kStar, size: 14),
       ],
     );
   }
