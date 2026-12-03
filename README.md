@@ -1,52 +1,159 @@
-# 📚 Bookly App
 
-![Image](https://github.com/user-attachments/assets/79b51259-1203-41e4-a3b5-8c0141481398)
+<div align="center">
 
-# 📚 Bookly - Your Digital Library & Book Explorer
+# 📚 BOOKLY
 
-A sophisticated, feature-rich Flutter application designed for book enthusiasts. **Bookly** serves as a digital gateway to millions of titles, leveraging the **Google Books API** to provide users with an immersive browsing, searching, and previewing experience within a sleek, modern interface.
+**A Book Discovery App Built with Flutter**
 
----
+Explore books, discover different categories, search for titles, and view detailed book information with preview links — all in a clean dark-themed interface.
 
-## 🌟 Project Overview
+![Flutter](https://img.shields.io/badge/Flutter-3.7.2+-02569B?logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-3.7.2+-0175C2?logo=dart&logoColor=white)
+![State Management](https://img.shields.io/badge/State%20Management-Cubit-blue)
+![API](https://img.shields.io/badge/API-Google%20Books-4285F4?logo=google)
 
-**Bookly** is more than just a book directory; it is a meticulously crafted **discovery platform** built to showcase the power of clean code and high-end UI design. The app was engineered with a focus on **performance and scalability**, ensuring that users can effortlessly explore vast categories, from the latest bestsellers to timeless classics.
-
-By integrating **declarative routing** and **robust state management**, Bookly offers a seamless user journey—from a captivating splash screen to detailed book profiles with real-time data fetching. It is a perfect example of how to handle complex external data streams while maintaining a **minimalist and responsive user interface**.
-
----
-
-## 🚀 Key Features (Detailed)
-
-* **🔍 Real-Time Intelligent Search:** Instantly find any book across the global Google Books database with a highly responsive search engine.
-* **📖 Immersive Book Previews:** Seamlessly transition to a dedicated preview mode to explore book content before diving in.
-* **✨ Curated Book Categories:** Browse through dynamically fetched collections of the newest and most popular releases.
-* **📊 Detailed Metadata Display:** Access comprehensive information including author bios, ratings, descriptions, and high-quality cover art.
-* **⚡ Blazing Fast Navigation:** Powered by **GoRouter** for a smooth, app-like feel with deep-linking capabilities.
-* **📱 Adaptive Layout:** A fully responsive UI designed to provide a premium experience across all mobile screen sizes.
+</div>
 
 ---
 
-## 🛠️ Tech Stack & Architecture
+## 📱 App Showcase
 
-* **Framework:** **Flutter & Dart** – For a fast and consistent cross-platform performance.
-* **State Management:** **Flutter Bloc / Cubit** – Ensuring a predictable, reactive, and easily testable application state.
-* **Navigation:** **GoRouter** – Utilizing declarative routing for complex navigation flows and better deep-linking.
-* **Networking:** **Dio** – A powerful HTTP client for efficient data fetching and error handling with the Google Books API.
-* **Architecture:** **MVVM (Model-View-ViewModel)** – Organized with a feature-based folder structure for maximum maintainability.
-* **Service Locator:** **GetIt** – Implementing clean Dependency Injection for a decoupled codebase.
-* **Data Handling:** Expertly managed JSON serialization and data modeling.
+<div align="center">
 
----
+![Bookly App Showcase](assets/images/bookly-showcase.png)
 
-## 📥 Installation & Setup
+</div>
 
-To explore the code or run the app locally:
+## ✨ Features
+
+- **Book Discovery:** Explore featured and newest books.
+- **Book Categories:** Browse books through different categories.
+- **Book Search:** Search for books using the Google Books API.
+- **Book Details:** View book information, authors, descriptions, ratings, and page counts when available.
+- **Suggested Books:** Discover related book suggestions on the details screen.
+- **Book Preview:** Open available book previews through an external browser.
+- **External Links:** Open available book links using the device's browser.
+- **Dark UI:** A consistent dark-themed reading and browsing experience.
+
+## 🖼️ Screenshots
+
+<div align="center">
+
+![Bookly Screenshots](assets/images/bookly-screenshots.webp)
+
+</div>
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| Flutter & Dart | Cross-platform app development |
+| Flutter Bloc / Cubit | State management |
+| Dio | HTTP requests and API communication |
+| Google Books API | Book data and search results |
+| GetIt | Dependency management / Service Locator |
+| GoRouter | App navigation and routing |
+| Dartz | Functional error handling with Either |
+| Equatable | Value equality |
+| Cached Network Image | Network image caching |
+| Google Fonts | Typography |
+| URL Launcher | Opening external links |
+| Android Intent Plus | Android external intents |
+
+## 🏗️ Architecture
+
+The project follows a feature-oriented structure and uses Cubit with the Repository Pattern to organize application logic and data access.
+
+Main flow:
+
+`UI → Cubit → Repository → API Service`
+
+### Main Components
+
+- **Presentation:** Screens, widgets, and Cubits.
+- **Data:** API services and book data models.
+- **Core:** Shared utilities, constants, routing, and repository abstractions.
+- **Dependency Management:** GetIt for registering and accessing dependencies.
+
+## 🌐 API Integration
+
+Bookly uses the **Google Books API** to retrieve book information.
+
+The app handles:
+- Fetching featured books.
+- Fetching newest books.
+- Searching for books.
+- Mapping API responses into application data models.
+- Displaying available book metadata and cover images.
+
+## 🚀 Getting Started
 
 ### Prerequisites
-* Flutter SDK (Latest Version)
 
-### Steps
-1. **Clone the repository:**
+- Flutter SDK
+- Dart SDK `^3.7.2`
+- Android Studio or VS Code
+
+### Installation
+
+1. Clone the repository:
+
    ```bash
-   git clone https://github.com/elsankry02/bookly_app.git
+   git clone https://github.com/elsankary02/bookly.git
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd bookly
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   flutter pub get
+   ```
+
+4. Run the application:
+
+   ```bash
+   flutter run
+   ```
+
+## 📂 Project Structure
+
+```text
+lib/
+├── Features/
+│   ├── data/
+│   │   ├── book_model/
+│   │   └── services/
+│   └── presentation/
+│       ├── home_page/
+│       ├── search_page/
+│       └── book_details_page/
+│
+├── core/
+│   ├── Function/
+│   ├── constant/
+│   └── repos/
+│
+├── app.dart
+└── main.dart
+```
+
+## 👨‍💻 Developer
+
+**Mohamed Ibrahim**
+
+Flutter Developer
+
+- GitHub: [@elsankary02](https://github.com/elsankary02)
+
+---
+
+<div align="center">
+
+**Built with Flutter 💙**
+
+</div>
