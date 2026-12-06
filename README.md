@@ -7,6 +7,11 @@
 
 Explore books, discover different categories, search for titles, and view detailed book information with preview links — all in a clean dark-themed interface.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/images/bookly-dark.svg">
+  <img alt="Bookly App Showcase" src="assets/images/bookly-light.svg" width="100%">
+</picture>
+
 ![Flutter](https://img.shields.io/badge/Flutter-3.7.2+-02569B?logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-3.7.2+-0175C2?logo=dart&logoColor=white)
 ![State Management](https://img.shields.io/badge/State%20Management-Cubit-blue)
@@ -15,14 +20,6 @@ Explore books, discover different categories, search for titles, and view detail
 </div>
 
 ---
-
-## 📱 App Showcase
-
-<div align="center">
-
-![Bookly App Showcase](assets/images/bookly-showcase.png)
-
-</div>
 
 ## ✨ Features
 
